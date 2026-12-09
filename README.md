@@ -2,7 +2,7 @@
 
 # Kairo
 
-Marketing site for Kairo — a local-first study app  
+Landing site for Kairo, a local-first study app  
 (notes, flashcards, and AI on your own computer).
 
 <br />
